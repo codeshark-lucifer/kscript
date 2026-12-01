@@ -1,0 +1,30 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheelhouse/
+
+# Notebook and tool state
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Extracted local datasets and review state
+/datasets/
+/datasets_200/
+/datasets_raw/
+/folder_all/
+
+# Keep only the selected trained checkpoint
+/checkpoints/*
+!/checkpoints/khmer_crnn_best.pt
+
+# Local secrets and logs
+.env
+.env.*
+!.env.example
+*.log
